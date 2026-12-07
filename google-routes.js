@@ -1,14 +1,14 @@
 /* Official Maps URLs: no API key, no geolocation, at most 3 intermediate stops. */
 const LEG_MODES=[
  ['transit','walking','transit','walking','walking','transit'],
- ['transit','walking','transit','walking','walking','walking','walking','transit'],
+ ['transit','walking','transit','walking','walking','walking','walking','walking','transit'],
  ['transit','transit','transit','transit','transit','transit','walking','transit','transit'],
  ['transit','transit','walking','transit','transit','transit','transit','transit','transit','walking'],
  ['transit','walking','walking','walking','walking','walking','transit',null]
 ];
 const WALK_BUNDLES=[
  [{title:'银座购物 → 築地すしくろ晚餐',names:['伊东屋','GINZA SIX','UNIQLO','築地すしくろ 銀座インズ店'],places:['G.Itoya Ginza Japan','GINZA SIX Tokyo Japan','UNIQLO Ginza Japan','Tsukiji Sushi Kuro Ginza INZ Tokyo Japan'],note:'含2个途经点；逛完银座后步行去银座 INZ 1 B1F 现场排队吃晚餐。'}],
- [{title:'赤羽桥 → 增上寺',names:['赤羽桥路口','增上寺'],places:['Akabanebashi Intersection Tokyo Japan','Zojoji Temple Tokyo Japan'],note:'停车场楼梯视排队情况加拍。'},{title:'涩谷午餐 → 日落 → 晚餐',names:['涩谷十字路口','牛角道玄坂','涩谷 SKY','涩谷中心街'],places:['Shibuya Scramble Crossing Tokyo Japan','Gyukaku Shibuya Dogenzaka Tokyo Japan','Shibuya Scramble Square Tokyo Japan','Shibuya Center Gai Tokyo Japan'],note:'12:30 烤肉 → 14:40/15:00 涩谷 SKY 看日落 → 17:30 晚餐室内歇脚。'}],
+ [{title:'赤羽桥 → 增上寺',names:['赤羽桥路口','增上寺'],places:['Akabanebashi Intersection Tokyo Japan','Zojoji Temple Tokyo Japan'],note:'停车场楼梯视排队情况加拍。'},{title:'牛角 → 代代木公园 → 涩谷 SKY → 晚餐',names:['牛角道玄坂','代代木公园','涩谷 SKY','涩谷中心街'],places:['Gyukaku Shibuya Dogenzaka Tokyo Japan','Yoyogi Park Tokyo Japan','Shibuya Scramble Square Tokyo Japan','Shibuya Center Gai Tokyo Japan'],note:'12:30 烤肉 → 14:15 代代木公园（15:35 离开）→ 16:00 涩谷 SKY 日落 → 18:00 晚餐室内歇脚。'}],
  [{title:'元箱根港 → 箱根神社',names:['元箱根港','箱根神社'],places:['Motohakone Port Japan','Hakone Shrine Japan'],note:'仅湖岸步行段。登山电车、缆车和船必须分别查运营，不能合成全天步行路线。'}],
  [{title:'河口湖站 → 缆车山麓站',names:['河口湖站','全景缆车山麓站'],places:['Kawaguchiko Station Japan','Mt. Fuji Panoramic Ropeway Japan'],note:'只到山麓乘车处，不是步行登山路线。大石公园往返使用下面的公共交通分段。'}],
  [{title:'浅草 → 雷门 → 浅草寺 → 吾妻桥',names:['浅草站','雷门','浅草寺','吾妻桥'],places:['Asakusa Station Tokyo Japan','Kaminarimon Tokyo Japan','Senso-ji Tokyo Japan','Azumabashi Bridge Tokyo Japan'],note:'含2个途经点；吾妻桥拍晴空塔外观后回浅草午餐取行李。'}]
