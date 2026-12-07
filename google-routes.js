@@ -1,13 +1,13 @@
 /* Official Maps URLs: no API key, no geolocation, at most 3 intermediate stops. */
 const LEG_MODES=[
- ['transit','walking','transit','walking','walking','walking','transit'],
+ ['transit','walking','transit','walking','walking','transit'],
  ['transit','walking','transit','walking','walking','walking','transit','walking','transit','transit'],
  ['transit','transit','transit','transit','transit','transit','walking','transit','transit'],
- ['transit','transit','walking','walking','transit','transit','transit','walking'],
+ ['transit','transit','walking','transit','transit','transit','transit','transit','transit','walking'],
  ['transit','walking','walking','walking','walking','walking','transit','transit',null]
 ];
 const WALK_BUNDLES=[
- [{title:'银座购物候选串点',names:['美登利银座','伊东屋','GINZA SIX','UNIQLO','美登利银座'],places:['Umegaoka Sushi no Midori Ginza Japan','G.Itoya Ginza Japan','GINZA SIX Tokyo Japan','UNIQLO Ginza Japan','Umegaoka Sushi no Midori Ginza Japan'],note:'含3个途经点，是候选购物路线，实际选两家并留意叫号；不是要求全部逛完。'}],
+ [{title:'银座购物 → 築地すしくろ晚餐',names:['伊东屋','GINZA SIX','UNIQLO','築地すしくろ 銀座インズ店'],places:['G.Itoya Ginza Japan','GINZA SIX Tokyo Japan','UNIQLO Ginza Japan','Tsukiji Sushi Kuro Ginza INZ Tokyo Japan'],note:'含2个途经点；逛完银座后步行去银座 INZ 1 B1F 现场排队吃晚餐。'}],
  [{title:'赤羽桥 → 增上寺',names:['赤羽桥路口','增上寺'],places:['Akabanebashi Intersection Tokyo Japan','Zojoji Temple Tokyo Japan'],note:'停车场楼梯视排队情况加拍。'},{title:'涩谷购物 → 代代木公园',names:['涩谷中心街','代代木公园'],places:['Shibuya Center Gai Tokyo Japan','Yoyogi Park Tokyo Japan'],note:'购物后散步。'}],
  [{title:'元箱根港 → 箱根神社',names:['元箱根港','箱根神社'],places:['Motohakone Port Japan','Hakone Shrine Japan'],note:'仅湖岸步行段。登山电车、缆车和船必须分别查运营，不能合成全天步行路线。'}],
  [{title:'河口湖站 → 缆车山麓站',names:['河口湖站','全景缆车山麓站'],places:['Kawaguchiko Station Japan','Mt. Fuji Panoramic Ropeway Japan'],note:'只到山麓乘车处，不是步行登山路线。大石公园往返使用下面的公共交通分段。'}],
