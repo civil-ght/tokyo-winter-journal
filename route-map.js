@@ -1,10 +1,10 @@
 /* Locally rendered schematic; no map tiles, API key, device location or route requests. */
 const ROUTE_DAYS=[
  {label:'12.30',name:'落地 · 银座',color:'#b75243',summary:'成田 → 新宿／新大久保 → 晚上的银座 → 酒店',area:'city',city:['base','ginza','base'],region:['narita','tokyo'],mode:'机场铁路 ＋ 市内电车',tip:'先安顿，晚上再去银座。购物和晚餐按体力取舍，正餐不选拉面。'},
- {label:'12.31',name:'漫游 · 跨年',color:'#a77c32',summary:'酒店 → 赤羽桥 → 增上寺 → 涩谷 → 代代木公园 → 酒店；深夜往返明治神宫',area:'city',city:['base','tower','zojoji','shibuya','park','base','meiji','base'],region:['tokyo'],mode:'市内电车 ＋ 步行',tip:'下午回酒店补觉。跨年仍去明治神宫；图中的神宫段是深夜单独出发。'},
+ {label:'12.31',name:'跨年 · 日落',color:'#a77c32',summary:'赤羽桥 → 增上寺 → 牛角午餐 → 涩谷 SKY 日落 → 晚餐歇脚 → 明治神宫',area:'city',city:['base','tower','zojoji','shibuya','meiji','base'],region:['tokyo'],mode:'市内电车 ＋ 步行',tip:'12:30 牛角烤肉，下午上涩谷 SKY 看 16:37 日落，晚上室内歇脚后去明治神宫。'},
  {label:'01.01',name:'箱根 · 山湖',color:'#437d80',summary:'新宿 ⇄ 箱根：浪漫特快，汤本 → 强罗 → 大涌谷 → 芦之湖 → 返程',area:'region',city:['base'],region:['tokyo','hakone','tokyo'],mode:'浪漫特快 ＋ 箱根区域交通',tip:'来回都按浪漫特快，晚上仍住东京。1/1 回到新宿即止，不另排银座。'},
  {label:'01.02',name:'河口湖 · 富士',color:'#706697',summary:'新宿 ⇄ 河口湖：上午缆车与小作，大石公园看日落再乘红线回站',area:'region',city:['base'],region:['tokyo','kawaguchiko','tokyo'],mode:'高速巴士往返（已购）＋ 周游巴士红线',tip:'已锁定 07:35 去、18:30 回高速巴士；大石公园看 16:40 日落后坐 17:27 红线回站。'},
- {label:'01.03',name:'浅草 · 返程',color:'#50734b',summary:'酒店 → 浅草寺 → 晴空塔 → 浅草取行李 → 成田机场',area:'city',city:['base','asakusa','skytree','asakusa'],region:['tokyo','narita'],mode:'市内电车 ＋ 机场方向列车',tip:'行李按现计划寄存在浅草，去晴空塔后需回取；机场列车另查实际班次。'}
+ {label:'01.03',name:'浅草 · 返程',color:'#50734b',summary:'酒店 → 浅草寺 → 吾妻桥拍晴空塔外观 → 浅草取行李 → 成田机场',area:'city',city:['base','asakusa','skytree','asakusa'],region:['tokyo','narita'],mode:'市内电车 ＋ 机场方向列车',tip:'已选 12/31 涩谷 SKY，今天不上晴空塔，吾妻桥拍外观后回浅草午餐取行李去机场。'}
 ];
 const MAP_POINTS={
  region:{narita:{x:560,y:65,label:'成田机场',sub:'NARITA',dx:0,dy:-27,anchor:'middle',q:'Narita Airport Terminal 1'},tokyo:{x:394,y:120,label:'东京 · 住宿基地',sub:'TOKYO',dx:0,dy:-29,anchor:'middle',q:'Shin-Okubo Station'},kawaguchiko:{x:100,y:186,label:'河口湖',sub:'01.02 · 当日往返',dx:0,dy:-27,anchor:'middle',q:'Kawaguchiko Station'},hakone:{x:190,y:267,label:'箱根',sub:'01.01 · 当日往返',dx:23,dy:4,anchor:'start',q:'Hakone-Yumoto Station'}},
