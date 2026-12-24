@@ -4,7 +4,7 @@ window.ROUTE_STEPS=[
  ['13:40','成田 T1','入境、取行李后到B1铁路层。','Narita Airport Terminal 1','N’EX 到新宿；按实际班次'],
  ['约16:15','新宿 → 新大久保','先到住宿区，不带箱子逛银座。','Shin-Okubo Station','山手线1站，再步行到酒店'],
  ['约16:45','入住Koryukaku','放下行李、稍作休息。','Hotel Koryukaku Shinjuku','电车去银座／新桥，再步行'],
- ['约18:20','银座购物 · 选两家','候选顺序：百货地库 → 伊东屋 → GINZA SIX／UNIQLO。不是全部必逛。','G.Itoya Ginza','步行前往银座 INZ 1 吃晚餐'],
+ ['约18:20','银座购物 · 户外与文具','先逛伊东屋／GINZA SIX（5F 始祖鸟）或 DESCENTE GINZA（水沢羽绒）；吃完 19:15 寿司后步行 4 分钟可逛京桥 Montbell（开到 21:00，非免税）。','G.Itoya Ginza','步行前往银座 INZ 1 吃晚餐'],
  ['约19:15','築地すしくろ 銀座インズ店','不开放网订，现场排队入店；排队长就改新桥／有乐町烧鸟、丼饭或定食。正餐不选拉面。','Tsukiji Sushi Kuro Ginza INZ Tokyo','饭后步行去四丁目拍夜景，体力不足直接回'],
  ['晚饭后 · 可选','银座四丁目拍夜景','钟楼与街灯留10分钟；不为拍照折返太远。','SEIKO HOUSE GINZA','从附近车站乘电车返回住宿区'],
  ['约22:15','回 Koryukaku','买早餐、充电，准备第二天漫游。','Hotel Koryukaku Shinjuku','当天结束']
